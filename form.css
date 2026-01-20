@@ -1,0 +1,32 @@
+.form{
+    height: 300px;
+    width: 200px;
+    background-color: #f0932b;
+    margin:0px auto;
+    padding: 20px 0px 10px 20px;
+    border-radius: 10px;
+
+}
+.input-fill{
+    margin:0px 0px 10px 0px;
+}
+
+input[type="text"], input[type="password"], input[type="email"], input[type="tel"]{
+    width: 150px;
+    height: 15px;
+    border: 2px solid grey;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+input[type="submit"]{
+    width: 100px;
+    height: 30px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+ 
+}
+

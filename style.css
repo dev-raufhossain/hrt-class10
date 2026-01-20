@@ -1,0 +1,33 @@
+.div1{
+    width: 800px;
+    height: 500px;
+    background: url("4.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+    background-position: center;
+}
+
+
+.div2{
+    width: 300px;
+    height: 300px;
+    background: red;
+    padding: 50px 20px 50px 100px;
+    margin: 50px 100px 0px 100px;
+    color: white;
+    border-top: 15px solid yellow;
+    border-right: 15px dashed green;
+    border-bottom: 15px dotted blue;
+    border-left: 15px double purple;
+    border-radius: 0%;
+    -webkit-border-radius: 0%;
+    -moz-border-radius: 0%;
+    -ms-border-radius: 0%;
+    -o-border-radius: 0%;
+}
+
+
+.he{
+    text-align: center;
+}
